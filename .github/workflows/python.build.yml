@@ -44,6 +44,18 @@ jobs:
       run: |
         python TEST_PARSING.py
         python TEST_SCANNING.py
-        # Broken, logs are borked too so i cant do anything to fix. It is evident that NOTHING in this assignment was tested on an evironment other than the professor's. Do better.
-        #python TEST_INTEGRATION.py
         python TEST_GRAPH.py
+
+    - name: Run scanning tests
+      working-directory: KubeSec-master
+      run: |
+
+    # Broken, logs are borked too so i cant do anything to fix. It is evident that NOTHING in this assignment was tested on an evironment other than the professor's. Do better.
+    #- name: Run integration tests
+    #  working-directory: KubeSec-master
+    #  run: |
+    #    python TEST_INTEGRATION.py
+
+    - name: Run graph tests
+      working-directory: KubeSec-master
+      run: |
