@@ -302,17 +302,8 @@ def scanSingleManifest( path_to_script ):
             run.results.append(result)
 
     _, templ_secret_, valid_taint_secr  = graphtaint.mineSecretGraph(path_to_script, yaml_dict, dict_secret) 
-    # print(within_secret_) 
-    # print(templ_secret_) 
-    # print(valid_taint_secr) 
-    '''
-    taint tracking for over privileges 
-    '''
-    #valid_taint_privi  = scanForOverPrivileges( path_to_script )
-    # print(valid_taint_privi) 
-
-    return within_secret_, templ_secret_, valid_taint_secr 
-
+    valid_taint_privi = scanForOverPrivileges(path_to_script)
+    return within_secret_, templ_secret_, valid_taint_secr, valid_taint_privi
 
  
 
@@ -587,9 +578,8 @@ def runScanner(dir2scan):
                 val_cnt = val_cnt + 1 
                 print(constants.ANLYZING_KW + yml_ + constants.COUNT_PRINT_KW + yml_ +str(val_cnt) )
                 print("get valid taint secrets")
-                within_secret_, templ_secret_, valid_taint_secr  = scanSingleManifest( yml_ )
+                within_secret_, templ_secret_, valid_taint_secr, valid_taint_privi = scanSingleManifest( yml_ )
                 print("get privileged security contexts")
-                valid_taint_privi  = scanForOverPrivileges( yml_ )
                 print("get insecure HTTP")            
                 http_dict             = scanForHTTP( yml_ )
                 print("get missing security context") 
