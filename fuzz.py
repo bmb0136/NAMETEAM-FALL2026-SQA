@@ -2,10 +2,11 @@ import sys
 import os
 import random
 import string
-import dataclasses
+import tempfile
+from dataclasses import dataclass
 from typing import Any, TypeVar, Union
 
-ITERATIONS = 1000
+ITERATIONS = 4269
 
 # Add KubeSec-master to sys.path to allow importing parser and constants
 sys.path.append(os.path.abspath("KubeSec-master"))
@@ -19,7 +20,7 @@ except ImportError as e:
 
 T = TypeVar("T")
 
-@dataclasses.dataclass
+@dataclass
 class FuzzResult:
     method_name: str
     input_type: str
@@ -30,26 +31,45 @@ class FuzzResult:
 def generate_random_string(length: int = 10) -> str:
     return "".join(random.choices(string.printable, k=length))
 
-def generate_nested_dict(depth: int = 5) -> Any:
-    if depth <= 0:
-        return random.choice([
-            random.randint(0, 1000),
-            random.uniform(0, 1000),
-            generate_random_string(5),
-            None,
-            True,
-            False
-        ])
-    
-    choice = random.random()
-    if choice < 0.4:  # Dictionary
-        return {generate_random_string(5): generate_nested_dict(depth - 1) for _ in range(random.randint(1, 5))}
-    elif choice < 0.7:  # List
-        return [generate_nested_dict(depth - 1) for _ in range(random.randint(1, 5))]
-    else:  # Leaf
-        return generate_nested_dict(0)
+def generate_value() -> Any:
+    return random.choice([
+        random.randint(-1000, 1000),
+        random.uniform(-1000, 1000),
+        generate_random_string(67),
+        None,
+        True,
+        False
+    ])
 
-def run_fuzzer():
+def generate_nested_value(depth: int) -> Any:
+    choice = random.random()
+    if choice < 0.33:
+        return generate_nested_dict(depth - 1)
+    elif choice < 0.67:
+        return generate_nested_list(depth - 1)
+    else:
+        return generate_value()
+
+def generate_nested_dict(depth: int) -> dict[str, Any]:
+    if depth <= 0:
+        return generate_value()
+
+    return {
+        generate_random_string(10): generate_nested_value(depth)
+        for _ in range(random.randint(1, 10))
+    }
+
+def generate_nested_list(depth: int) -> list[Any]:
+    if depth <= 0:
+        return generate_value()
+
+    return [
+        generate_nested_value(depth)
+        for _ in range(random.randint(1, 10))
+    ]
+    
+
+def main():
     results: list[FuzzResult] = []
 
     def record_exception(method_name: str, input_type: str, e: Exception, input_repr: str):
@@ -61,17 +81,17 @@ def run_fuzzer():
             input_repr=input_repr
         ))
 
-    # 1. keyMiner(dic_, value)
+    # keyMiner(dic_, value)
     print("Fuzzing keyMiner...")
     for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
-        val = random.choice([generate_random_string(5), 42, None, True])
+        val = generate_value()
         try:
             parser.keyMiner(dic, val)
         except Exception as e:
             record_exception("keyMiner", f"dict/list + {type(val).__name__}", e, f"dic={repr(dic)}, val={repr(val)}")
 
-    # 2. getKeyRecursively(dict_, list2hold, depth_)
+    # getKeyRecursively(dict_, list2hold, depth_)
     print("Fuzzing getKeyRecursively...")
     for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
@@ -82,7 +102,7 @@ def run_fuzzer():
         except Exception as e:
             record_exception("getKeyRecursively", f"dict/list + list + int", e, f"dic={repr(dic)}, depth={depth}")
 
-    # 3. getValuesRecursively(dict_)
+    # getValuesRecursively(dict_)
     print("Fuzzing getValuesRecursively...")
     for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
@@ -91,47 +111,45 @@ def run_fuzzer():
         except Exception as e:
             record_exception("getValuesRecursively", "dict/list", e, f"dic={repr(dic)}")
 
-    # 4. getValsFromKey(dict_, target, list_holder)
+    # getValsFromKey(dict_, target, list_holder)
     print("Fuzzing getValsFromKey...")
     for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
-        target = generate_random_string(5)
+        target = generate_random_string(67)
         list_holder = []
         try:
             parser.getValsFromKey(dic, target, list_holder)
         except Exception as e:
             record_exception("getValsFromKey", "dict/list + str + list", e, f"dic={repr(dic)}, target={repr(target)}")
 
-    # 5. getSingleDict4MultiDocs(lis_dic)
+    # getSingleDict4MultiDocs(lis_dic)
     print("Fuzzing getSingleDict4MultiDocs...")
     for _ in range(ITERATIONS):
-        lis_dic = [generate_nested_dict(2) for _ in range(random.randint(1, 5))]
+        lis_dic = generate_nested_list(2)
         try:
             parser.getSingleDict4MultiDocs(lis_dic)
         except Exception as e:
             record_exception("getSingleDict4MultiDocs", "list[dict/list]", e, f"lis_dic={repr(lis_dic)}")
 
-    # 6. checkParseError(path_script)
+    # checkParseError(path_script)
     print("Fuzzing checkParseError...")
-    # Create some temporary files
-    for i in range(5):
-        filename = f"temp_test_{i}.yaml"
-        with open(filename, "w") as f:
-            if i == 0: f.write("invalid: : yaml")
-            elif i == 1: f.write("key: [unclosed list")
-            else: f.write("key: value")
-        
-        try:
-            parser.checkParseError(filename)
-        except Exception as e:
-            record_exception("checkParseError", "str (path)", e, f"path={filename}")
-        finally:
-            if os.path.exists(filename):
-                os.remove(filename)
+    for i in range(ITERATIONS):
+        with tempfile.NamedTemporaryFile("w") as f:
+            if i == 0:
+                f.write("invalid: : yaml")
+            elif i == 1:
+                f.write("key: [unclosed list")
+            else:
+                f.write("key: " + generate_random_string(10))
 
-    # 7. count_initial_comment_line (filepath)
+            try:
+                parser.checkParseError(f.name)
+            except Exception as e:
+                record_exception("checkParseError", "str (path)", e, f"path={filename}")
+
+    # count_initial_comment_line (filepath)
     print("Fuzzing count_initial_comment_line...")
-    for i in range(5):
+    for i in range(ITERATIONS):
         filename = f"temp_comment_{i}.yaml"
         with open(filename, "w") as f:
             f.write("# comment\n# comment\n---\nkey: value")
@@ -143,11 +161,10 @@ def run_fuzzer():
             if os.path.exists(filename):
                 os.remove(filename)
 
-    # 8. update_json_paths (paths)
+    # update_json_paths (paths)
     print("Fuzzing update_json_paths...")
     for _ in range(ITERATIONS):
-        paths = [generate_random_string(5) for _ in range(random.randint(1, 5))]
-        # Add some edge case paths
+        paths = [generate_random_string(42) for _ in range(random.randint(1, 5))]
         paths.append("[0].metadata.name")
         paths.append("app.kubernetes.io/release")
         try:
@@ -155,9 +172,9 @@ def run_fuzzer():
         except Exception as e:
             record_exception("update_json_paths", "list[str]", e, f"paths={repr(paths)}")
 
-    # 9. checkIfValidK8SYaml(path2yaml)
+    # checkIfValidK8SYaml(path2yaml)
     print("Fuzzing checkIfValidK8SYaml...")
-    for i in range(5):
+    for i in range(ITERATIONS):
         filename = f"temp_k8s_{i}.yaml"
         with open(filename, "w") as f:
             if i == 0: f.write("apiVersion: v1\nkind: Pod\nmetadata:\n  name: test")
@@ -171,11 +188,10 @@ def run_fuzzer():
             if os.path.exists(filename):
                 os.remove(filename)
 
-    # 10. checkIfWeirdYAML(yaml_script)
+    # checkIfWeirdYAML(yaml_script)
     print("Fuzzing checkIfWeirdYAML...")
     for _ in range(ITERATIONS):
         yaml_script = generate_random_string(20)
-        # Inject some weird paths
         if random.random() < 0.5:
             yaml_script += constants.WEIRD_PATHS[0]
         try:
@@ -209,4 +225,4 @@ def run_fuzzer():
     print(f"Fuzzing complete. Found {len(results)} exceptions. Results written to fuzz_results.txt")
 
 if __name__ == "__main__":
-    run_fuzzer()
+    main()
