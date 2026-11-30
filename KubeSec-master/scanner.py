@@ -573,10 +573,7 @@ def runScanner(dir2scan):
     for yml_ in all_yml_files:
         if(parser.checkIfWeirdYAML ( yml_  )  == False):
             logger.info(f"Scanning file: {yml_}")
-            print ("
-
---------------- FILE --------------
-	-->",yml_)
+            print("\n--------------- FILE --------------\n\t-->", yml_)
             if( ( parser.checkIfValidK8SYaml( yml_ ) ) or (  parser.checkIfValidHelm( yml_ ) ) ) and parser.checkParseError( yml_) :
                 helm_flag             = parser.checkIfValidHelm(yml_)
                 k8s_flag              = parser.checkIfValidK8SYaml(yml_)
@@ -622,9 +619,7 @@ def runScanner(dir2scan):
                 unconfied_seccomp_dict= scanForUnconfinedSeccomp( yml_ )
                 print(" scan for cap sys module ")
                 cap_module_dic        = scanForCAPMODULE( yml_ )
-                print (" 
-
----------------END FILE RUNNING--------------")
+                print("\n---------------END FILE RUNNING--------------")
                 print(constants.SIMPLE_DASH_CHAR )
                 all_content.append( ( dir2scan, yml_, within_secret_, templ_secret_, valid_taint_secr, valid_taint_privi, http_dict, absentSecuContextDict, defaultNameSpaceDict, absentResourceDict, rollingUpdateDict, absentNetPolicyDic, pid_dic, ipc_dic, dockersock_dic, host_net_dic, cap_sys_dic, host_alias_dic, allow_privi_dic, unconfied_seccomp_dict, cap_module_dic, k8s_flag, helm_flag ) )
             else:
@@ -709,7 +704,7 @@ def scanForCAPMODULE(path_script ):
                 line_number = parser.show_line_for_paths(path_script,capsys_key[-3])
                 for line in line_number:
                     logger.info(f"Capability Misuse violation found at line: {line}")
-                        result= Result(rule_id='SLIKUBE_06',rule_index= 5, level='error',attachments = [] ,message=Message(text=" Capability Misuse"))
+                    result= Result(rule_id='SLIKUBE_06',rule_index= 5, level='error',attachments = [] ,message=Message(text=" Capability Misuse"))
                     location = Location(physical_location=PhysicalLocation(artifact_location=ArtifactLocation(uri=path_script),region = Region(start_line =line)))
                     result.locations = [location]
                     run.results.append(result)
