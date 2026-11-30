@@ -11,6 +11,7 @@ import pandas as pd
 import numpy as np
 import json
 import logging
+from sarif_om import SarifLog, Run, Tool, ToolComponent, ReportingDescriptor, Message, ReportingConfiguration, Result, Location, PhysicalLocation, ArtifactLocation, Region
 
 # Configure logging
 logging.basicConfig(
