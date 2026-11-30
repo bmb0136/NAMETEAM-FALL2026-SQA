@@ -363,11 +363,9 @@ def scanForDefaultNamespace(path_scrpt):
                         run.results.append(result)
                     prop_value = constants.YAML_SKIPPING_TEXT 
                     if ( constants.DEPLOYMENT_KW in all_values ) : 
-                        prop_value = constants.DEPLOYMENT_KW
-                        lis.append( prop_value )
+                        lis.append( constants.DEPLOYMENT_KW )
                     elif ( constants.POD_KW in all_values ) :
-                        prop_value = constants.POD_KW 
-                        lis.append( prop_value )
+                        lis.append( constants.POD_KW )
                     else: 
                         holder_ = [] 
                         parser.getValsFromKey(yaml_di, constants.KIND_KEY_NAME, holder_ )

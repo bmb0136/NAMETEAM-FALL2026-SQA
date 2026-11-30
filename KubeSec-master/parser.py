@@ -329,34 +329,18 @@ def show_line_for_paths(  filepath, key): #key_jsonpath_mapping is a global dict
                 #print(i)
                 yq_parameter = i + " | key | line "
                 #print(yq_parameter)
-                result = subprocess.check_output(["yq", yq_parameter , filepath], universal_newlines=True)
-                #result = subprocess.run(["C:/ProgramData/Chocolatey/bin/yq ",yq_parameter, filepath], shell = True, text= True, capture_output= True,cwd= env_PATH ) #env= {'PATH' : env_PATH}
-                #env= {'PATH': 'C:\ProgramData\Chocolatey\bin'}
-                #print(result)
-                output = result.split("---")
-                for line in output:
-                    line.replace("\n","")
-                    line_convert = int(line)
-                    print(type(line_convert))
-                    if(line_convert >0):
-                        line_number = line_convert + count_initial_comment_line(filepath)
-                        lines.append(line_number)
-                #print(lines)
-        else:
-            yq_parameter = key_jsonpath_mapping[key]+ " | key | line "
-            result = subprocess.check_output(["yq", yq_parameter , filepath], universal_newlines=True)
-                #result = subprocess.run(["C:/ProgramData/Chocolatey/bin/yq ",yq_parameter, filepath], shell = True, text= True, capture_output= True,cwd= env_PATH ) #env= {'PATH' : env_PATH}
-                #env= {'PATH': 'C:\ProgramData\Chocolatey\bin'}
-                
-            output = result.split("---")
-            for line in output:
-                line.replace("\n","")
-                line_convert = int(line)
-                #print(type(line_convert))
-                if(line_convert >0):
-                    line_number = line_convert + count_initial_comment_line(filepath)
-                    lines.append(line_number)
-                #print(lines)
+                try:
+                    result = subprocess.check_output(["yq", yq_parameter , filepath], universal_newlines=True)
+                    output = result.split("---")
+                    for line in output:
+                        line = line.strip()
+                        if not line: continue
+                        try:
+                            line_convert = int(line)
+                            if line_convert > 0:
+                                lines.append(line_convert + count_initial_comment_line(filepath))
+                        except ValueError: pass
+                except (subprocess.CalledProcessError, ValueError): pass
                    
     return lines
 
