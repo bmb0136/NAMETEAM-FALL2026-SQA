@@ -5,6 +5,8 @@ import string
 import dataclasses
 from typing import Any, TypeVar, Union
 
+ITERATIONS = 1000
+
 # Add KubeSec-master to sys.path to allow importing parser and constants
 sys.path.append(os.path.abspath("KubeSec-master"))
 
@@ -61,7 +63,7 @@ def run_fuzzer():
 
     # 1. keyMiner(dic_, value)
     print("Fuzzing keyMiner...")
-    for _ in range(50):
+    for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
         val = random.choice([generate_random_string(5), 42, None, True])
         try:
@@ -71,7 +73,7 @@ def run_fuzzer():
 
     # 2. getKeyRecursively(dict_, list2hold, depth_)
     print("Fuzzing getKeyRecursively...")
-    for _ in range(50):
+    for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
         list2hold = []
         depth = random.randint(0, 5)
@@ -82,7 +84,7 @@ def run_fuzzer():
 
     # 3. getValuesRecursively(dict_)
     print("Fuzzing getValuesRecursively...")
-    for _ in range(50):
+    for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
         try:
             list(parser.getValuesRecursively(dic))
@@ -91,7 +93,7 @@ def run_fuzzer():
 
     # 4. getValsFromKey(dict_, target, list_holder)
     print("Fuzzing getValsFromKey...")
-    for _ in range(50):
+    for _ in range(ITERATIONS):
         dic = generate_nested_dict(3)
         target = generate_random_string(5)
         list_holder = []
@@ -102,7 +104,7 @@ def run_fuzzer():
 
     # 5. getSingleDict4MultiDocs(lis_dic)
     print("Fuzzing getSingleDict4MultiDocs...")
-    for _ in range(50):
+    for _ in range(ITERATIONS):
         lis_dic = [generate_nested_dict(2) for _ in range(random.randint(1, 5))]
         try:
             parser.getSingleDict4MultiDocs(lis_dic)
@@ -143,7 +145,7 @@ def run_fuzzer():
 
     # 8. update_json_paths (paths)
     print("Fuzzing update_json_paths...")
-    for _ in range(50):
+    for _ in range(ITERATIONS):
         paths = [generate_random_string(5) for _ in range(random.randint(1, 5))]
         # Add some edge case paths
         paths.append("[0].metadata.name")
@@ -171,7 +173,7 @@ def run_fuzzer():
 
     # 10. checkIfWeirdYAML(yaml_script)
     print("Fuzzing checkIfWeirdYAML...")
-    for _ in range(50):
+    for _ in range(ITERATIONS):
         yaml_script = generate_random_string(20)
         # Inject some weird paths
         if random.random() < 0.5:
