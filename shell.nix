@@ -11,6 +11,7 @@ pkgs.mkShell {
       pandas
       sarif-om
       jschema-to-python
+      typer
     ]))
   ];
 }

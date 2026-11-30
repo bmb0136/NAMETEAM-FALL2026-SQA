@@ -27,7 +27,7 @@ jobs:
     - name: Install Python Dependencies
       run: | 
         python -m pip install --upgrade pip
-        pip install flake8 pytest requests pandas PyYAML ruamel.yaml pathlib sarif-om jschema-to-python
+        pip install flake8 pytest requests pandas PyYAML ruamel.yaml pathlib sarif-om jschema-to-python typer
 
     - name: Run Fuzzing
       run: |
