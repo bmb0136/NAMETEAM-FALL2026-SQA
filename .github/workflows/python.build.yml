@@ -34,7 +34,7 @@ jobs:
         python fuzz.py
 
     - name: Upload Fuzz Results
-      uses: actions/upload-artifact@v2
+      uses: actions/upload-artifact@v7
       with:
         name: fuzz-results
         path: fuzz_results.txt
