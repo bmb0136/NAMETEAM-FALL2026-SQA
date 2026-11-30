@@ -1,0 +1,615 @@
+2026-11-30 14:27:11,732 - KubeSecScanner - INFO - Starting runScanner for directory: TEST_ARTIFACTS
+2026-11-30 14:27:11,733 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/reso.app.yml
+2026-11-30 14:27:11,737 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/sni.values.yaml
+2026-11-30 14:27:11,745 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,780 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,811 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,827 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,843 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,859 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,874 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,922 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,937 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:11,953 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-30 14:27:12,033 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,042 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,050 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,054 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,058 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,062 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,065 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,070 - KubeSecScanner - INFO - No Network Policy violation found at line: 1
+2026-11-30 14:27:12,077 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,081 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,085 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp_secu_context_miss.yaml
+2026-11-30 14:27:12,106 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,116 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,126 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,131 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,135 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,140 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,145 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,159 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,164 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,169 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/gcr.deployment.yaml
+2026-11-30 14:27:12,194 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/githooks.yaml
+2026-11-30 14:27:12,287 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,309 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,328 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,337 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,347 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,357 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,366 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,395 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,405 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,414 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/ANOTHER.DOCKERSOCK.yaml
+2026-11-30 14:27:12,463 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:12,470 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:12,479 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:12,482 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:13,615 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:13,618 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:13,621 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:13,630 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:13,633 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:13,635 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.services.yml
+2026-11-30 14:27:13,651 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/skampi.values.yaml
+2026-11-30 14:27:13,655 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,665 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,674 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,679 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,684 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,688 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,693 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,706 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,711 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,715 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.nspace3.yaml
+2026-11-30 14:27:13,739 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/tasks.main.yml
+2026-11-30 14:27:13,747 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/list.k8s.yml
+2026-11-30 14:27:13,774 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:13,817 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:13,855 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:13,874 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:13,893 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:13,912 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:13,932 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:13,989 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:14,009 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:14,028 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/docker.sock.yaml
+2026-11-30 14:27:14,124 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,141 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,157 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,164 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,172 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,180 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,187 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,210 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,218 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,225 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/k8s.doc.network.yaml
+2026-11-30 14:27:14,266 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,284 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,300 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,308 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,317 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,325 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,333 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,358 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,366 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,374 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/deamonset1.yaml
+2026-11-30 14:27:14,416 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,432 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,447 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,454 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,461 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,469 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,476 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,497 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,505 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,512 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso1.yaml
+2026-11-30 14:27:14,551 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/absent.ingress.yaml
+2026-11-30 14:27:14,553 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,566 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,577 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,583 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,589 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,594 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,600 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,617 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,622 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,627 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/absent.prome.yaml
+2026-11-30 14:27:14,657 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,673 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,688 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,695 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,703 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,710 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,717 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,740 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,747 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,754 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso7.yaml
+2026-11-30 14:27:14,793 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:14,837 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:14,857 - KubeSecScanner - INFO - Over-privilege violation found at: ['spec.YAML.DOC.1', 'containers', '0', 'securityContext', 'privileged', True]
+2026-11-30 14:27:14,877 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:14,897 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:14,917 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:14,937 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:14,957 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:15,017 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:15,037 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:15,057 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/multi.doc.yaml
+2026-11-30 14:27:15,158 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/tango.values.yaml
+2026-11-30 14:27:15,184 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,230 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,271 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,292 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,312 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,333 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,354 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,415 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,436 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,456 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/present.varnish.yaml
+2026-11-30 14:27:15,560 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/bootstrap.debian.yaml
+2026-11-30 14:27:15,570 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,587 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,602 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,610 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,618 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,625 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,633 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,656 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,664 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,671 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso9.yaml
+2026-11-30 14:27:15,711 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:15,819 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:15,915 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:15,964 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:16,012 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:16,061 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:16,109 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:16,276 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:16,324 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:16,372 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-30 14:27:16,616 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,623 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,629 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,633 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,636 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,639 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,642 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,651 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,654 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,657 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/tp.nsp.dflt.yaml
+2026-11-30 14:27:16,674 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,683 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,691 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,695 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,699 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,703 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,707 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,718 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,722 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,726 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/tp.seccomp.unconfined.yaml
+2026-11-30 14:27:16,747 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/minecraft.values.yaml
+2026-11-30 14:27:16,758 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,780 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,800 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,810 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,820 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,830 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,840 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,881 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,891 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,901 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso8.yaml
+2026-11-30 14:27:16,952 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:16,982 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,010 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,023 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,037 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,051 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,064 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,105 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,119 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,132 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/php.roll.present.yaml
+2026-11-30 14:27:17,202 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,208 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,214 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,217 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,220 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,223 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,226 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,234 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,237 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,240 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/host-ipc-pid-true.yaml
+2026-11-30 14:27:17,256 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,339 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,414 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,451 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,488 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,526 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,563 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,675 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,712 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,750 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/cap-module-ostk.yaml
+2026-11-30 14:27:17,938 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:17,966 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:17,991 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,004 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,016 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,029 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,042 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,079 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,092 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,105 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso4.yaml
+2026-11-30 14:27:18,169 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,172 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,175 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,176 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,177 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,179 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,180 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,182 - KubeSecScanner - INFO - No Network Policy violation found at line: 1
+2026-11-30 14:27:18,185 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,186 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,187 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/absent.default1.yaml
+2026-11-30 14:27:18,196 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/nextcloud.values.yaml
+2026-11-30 14:27:18,203 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,240 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,256 - KubeSecScanner - INFO - Over-privilege violation found at: ['spec', 'containers', '0', 'securityContext', 'privileged', True]
+2026-11-30 14:27:18,272 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,288 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,304 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,320 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,336 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,385 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,401 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,417 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/artifact.nfs.server.yaml
+2026-11-30 14:27:18,497 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/start_vault_temp.yaml
+2026-11-30 14:27:18,503 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,513 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,522 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,526 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,531 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,536 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,540 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,553 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,558 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,563 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.nspace2.yaml
+2026-11-30 14:27:18,586 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/no.kind.yaml
+2026-11-30 14:27:18,607 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,617 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,626 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,631 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,635 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,640 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,645 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,659 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,663 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,668 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/bakis.rs.yaml
+2026-11-30 14:27:18,693 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,701 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,704 - KubeSecScanner - INFO - Over-privilege violation found at: ['spec', 'containers', '0', 'securityContext', 'privileged', True]
+2026-11-30 14:27:18,708 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,711 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,715 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,719 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,723 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,733 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,737 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,741 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/sample-nfs-server.yaml
+2026-11-30 14:27:18,760 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,772 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,783 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,788 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,794 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,799 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,804 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,820 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,825 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,831 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/present.default.ksql.yaml
+2026-11-30 14:27:18,859 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/cluster.svc.v.yaml
+2026-11-30 14:27:18,926 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:18,958 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:18,986 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,001 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,015 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,030 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,044 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,088 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,103 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,117 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/present.roll.yaml
+2026-11-30 14:27:19,191 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,198 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,202 - KubeSecScanner - INFO - Over-privilege violation found at: ['spec', 'containers', '0', 'securityContext', 'privileged', True]
+2026-11-30 14:27:19,205 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,208 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,211 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,214 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,218 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,227 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,230 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,233 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/allow.privilege.yaml
+2026-11-30 14:27:19,251 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/hello.values.yaml
+2026-11-30 14:27:19,256 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,268 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,278 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,284 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,290 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,295 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,301 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,317 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,323 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,328 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/roll.present.demo.yaml
+2026-11-30 14:27:19,358 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,463 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,556 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,603 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,650 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,696 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,742 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,881 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,939 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:19,986 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-30 14:27:20,221 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,246 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,268 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,279 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,291 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,302 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,313 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,346 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,357 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,368 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/nginx.present.yaml
+2026-11-30 14:27:20,426 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,435 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,443 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,447 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,451 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,455 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,459 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,471 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,475 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,479 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.glance.pv.yaml
+2026-11-30 14:27:20,501 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/calico.yaml
+2026-11-30 14:27:20,552 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,561 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,568 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,572 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,576 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,580 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,584 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,595 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,599 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,603 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/tp_secu_context_miss.yaml
+2026-11-30 14:27:20,624 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,648 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,668 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,678 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,689 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,699 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,709 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,741 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,751 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,761 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso6.yaml
+2026-11-30 14:27:20,814 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:20,877 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:20,933 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:20,962 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:20,990 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:21,018 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:21,047 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:21,133 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:21,161 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:21,189 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.http.yaml
+2026-11-30 14:27:21,355 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,391 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,407 - KubeSecScanner - INFO - Over-privilege violation found at: ['spec', 'containers', '0', 'securityContext', 'privileged', True]
+2026-11-30 14:27:21,424 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,440 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,457 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,476 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,510 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,560 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,576 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,593 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/no.secu.nfs.yaml
+2026-11-30 14:27:21,675 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,706 - KubeSecScanner - INFO - Starting scanForSecrets...
+2026-11-30 14:27:21,706 - KubeSecScanner - INFO - Secret found at key: password.properties
+2026-11-30 14:27:21,706 - KubeSecScanner - INFO - Secret found at key: username.properties
+2026-11-30 14:27:21,809 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,837 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,851 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,865 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,879 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,893 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,934 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,948 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:21,962 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso3.yaml
+2026-11-30 14:27:22,031 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,042 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,052 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,057 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,061 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,066 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,071 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,085 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,090 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,095 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/roll.present.deploy.yaml
+2026-11-30 14:27:22,120 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,148 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,173 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,186 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,198 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,210 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,223 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,261 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,273 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,286 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso5.yaml
+2026-11-30 14:27:22,349 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,370 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,390 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,400 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,409 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,419 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,429 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,458 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,468 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,478 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/no.secu.present.yaml
+2026-11-30 14:27:22,527 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.concourse.yaml
+2026-11-30 14:27:22,618 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,679 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,734 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,761 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,788 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,816 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,843 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,925 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,952 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:22,979 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/cap.sys.yaml
+2026-11-30 14:27:23,117 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,149 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,177 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,192 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,206 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,220 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,234 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,277 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,291 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,305 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-30 14:27:23,378 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,394 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,408 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,416 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,423 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,430 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,438 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,460 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,467 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,474 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/tp.default.nspace.yaml
+2026-11-30 14:27:23,512 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,537 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,559 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,570 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,582 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,593 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,604 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,638 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,649 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,660 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.secu.cont.yaml
+2026-11-30 14:27:23,718 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,749 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,778 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,792 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,806 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,820 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,834 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,877 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,891 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,905 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/present.deployment.default.yaml
+2026-11-30 14:27:23,977 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,015 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,048 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,064 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,081 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,098 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,115 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,166 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,183 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,199 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/host-net-tp.yaml
+2026-11-30 14:27:24,286 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,308 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,328 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,339 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,349 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,359 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,369 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,399 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,409 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,419 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.nspace1.yaml
+2026-11-30 14:27:24,471 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,487 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,513 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,521 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,528 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,535 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,542 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,564 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,571 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,578 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.no.reso2.yaml
+2026-11-30 14:27:24,615 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,624 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,632 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,636 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,640 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,644 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,648 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,660 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,664 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,668 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/fp.seccomp.unconfined.yaml
+2026-11-30 14:27:24,689 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,714 - KubeSecScanner - INFO - Starting scanForSecrets...
+2026-11-30 14:27:24,715 - KubeSecScanner - INFO - Secret found at key: password
+2026-11-30 14:27:24,715 - KubeSecScanner - INFO - Secret found at key: user
+2026-11-30 14:27:24,715 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,732 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,738 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,743 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,749 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,755 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,772 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,777 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,783 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/charts.values.yaml
+2026-11-30 14:27:24,812 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,835 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,846 - KubeSecScanner - INFO - Over-privilege violation found at: ['spec', 'containers', '0', 'securityContext', 'privileged', True]
+2026-11-30 14:27:24,856 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,866 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,876 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,887 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,897 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,928 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,938 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:24,948 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/test.sample.pod.yaml
+2026-11-30 14:27:25,001 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/kubecf.values.yaml
+2026-11-30 14:27:25,031 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,055 - KubeSecScanner - INFO - Starting scanForSecrets...
+2026-11-30 14:27:25,055 - KubeSecScanner - INFO - Secret found at key: user
+2026-11-30 14:27:25,055 - KubeSecScanner - INFO - Secret found at key: password
+2026-11-30 14:27:25,055 - KubeSecScanner - INFO - Secret found at key: user
+2026-11-30 14:27:25,056 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,072 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,077 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,083 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,088 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,094 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,110 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,116 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,121 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/helm.values.yaml
+2026-11-30 14:27:25,150 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,207 - KubeSecScanner - INFO - Starting scanForSecrets...
+2026-11-30 14:27:25,210 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,313 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,339 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,365 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,391 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,416 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,492 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,518 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,543 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/empty.yml
+2026-11-30 14:27:25,672 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/helm.stackgres.yaml
+2026-11-30 14:27:25,679 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,728 - KubeSecScanner - INFO - Starting scanForSecrets...
+2026-11-30 14:27:25,728 - KubeSecScanner - INFO - Secret found at key: postgresql-user
+2026-11-30 14:27:25,728 - KubeSecScanner - INFO - Secret found at key: postgresql-password
+2026-11-30 14:27:25,728 - KubeSecScanner - INFO - Secret found at key: rabbitmq-user
+2026-11-30 14:27:25,728 - KubeSecScanner - INFO - Secret found at key: rabbitmq-password
+2026-11-30 14:27:25,731 - KubeSecScanner - INFO - Starting scanForOverPrivileges for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,774 - KubeSecScanner - INFO - Starting scanForMissingSecurityContext for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,796 - KubeSecScanner - INFO - Starting scanForDefaultNamespace for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,818 - KubeSecScanner - INFO - Starting scanForResourceLimits for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,840 - KubeSecScanner - INFO - Starting scanForRollingUpdates for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,862 - KubeSecScanner - INFO - Starting scanForMissingNetworkPolicy for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,928 - KubeSecScanner - INFO - Starting scanDockerSock for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,950 - KubeSecScanner - INFO - Starting scanForHostNetwork for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:25,971 - KubeSecScanner - INFO - Starting scanForCAPSYS for file: TEST_ARTIFACTS/special.secret1.yaml
+2026-11-30 14:27:26,082 - KubeSecScanner - INFO - Scanning file: TEST_ARTIFACTS/keycloak.values.yaml
