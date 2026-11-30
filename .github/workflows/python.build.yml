@@ -1,6 +1,7 @@
 name: Build KubeTaint  
 
 on:
+  workflow_dispatch: {}
   push:
     branches: [ slikube-enhancement, master ]
   pull_request:
