@@ -17,21 +17,30 @@ jobs:
       uses: actions/setup-python@v2
       with:
         python-version: 3.11
-    # - name: Install Conda
-    #   uses: conda-incubator/setup-miniconda@v2
         
+    - name: Install yq
+      run: |
+        sudo wget https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64 -O /usr/bin/yq
+        sudo chmod +x /usr/bin/yq
+
     - name: Install Python Dependencies
       run: | 
-        # conda env create -f environment.yml
-        # conda activate slikube-enhancement        
         python -m pip install --upgrade pip
-        pip install flake8 pytest
-        pip install requests
-        pip install pandas
-        pip install PyYAML
-        pip install ruamel.yaml
-        pip install pathlib
-        # if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-    - name: Run integration and taint-related tests 
+        pip install flake8 pytest requests pandas PyYAML ruamel.yaml pathlib sarif-om jschema-to-python
+
+    - name: Run Fuzzing
       run: |
-        python TEST_PARSING.py  
+        python fuzz.py
+
+    - name: Upload Fuzz Results
+      uses: actions/upload-artifact@v2
+      with:
+        name: fuzz-results
+        path: fuzz_results.txt
+
+    - name: Run all tests
+      run: |
+        python KubeSec-master/TEST_PARSING.py
+        python KubeSec-master/TEST_SCANNING.py
+        python KubeSec-master/TEST_INTEGRATION.py
+        python KubeSec-master/TEST_GRAPH.py
