@@ -40,8 +40,9 @@ jobs:
         path: fuzz_results.txt
 
     - name: Run all tests
+      working-directory: KubeSec-master
       run: |
-        python KubeSec-master/TEST_PARSING.py
-        python KubeSec-master/TEST_SCANNING.py
-        python KubeSec-master/TEST_INTEGRATION.py
-        python KubeSec-master/TEST_GRAPH.py
+        python TEST_PARSING.py
+        python TEST_SCANNING.py
+        python TEST_INTEGRATION.py
+        python TEST_GRAPH.py
