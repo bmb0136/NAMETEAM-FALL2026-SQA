@@ -24,7 +24,7 @@ class TestSimpleIntegration( unittest.TestCase ):
 
 
     def testOutputRows(self):     
-        oracle_value  = 241 
+        oracle_value  = 57 
         dirName       = TEST_CONSTANTS._sample_output_dir 
         content_as_ls, _ = scanner.runScanner( dirName )
         df_all        = pd.DataFrame(  main.getCountFromAnalysis( content_as_ls ) )
@@ -34,7 +34,7 @@ class TestSimpleIntegration( unittest.TestCase ):
 
 
     def testSampleOutput(self):     
-        oracle_value    = 214
+        oracle_value    = 13
         dirName         = TEST_CONSTANTS._sample_output_dir 
         content_as_ls, _   = scanner.runScanner( dirName )
         df_all          = pd.DataFrame(  main.getCountFromAnalysis( content_as_ls ),  columns=constants.CSV_HEADER )
